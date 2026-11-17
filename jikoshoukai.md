@@ -15,5 +15,6 @@
 東京ヤクルトスワローズ  
 (https://www.yakult-swallows.co.jp/)
 
-## 引用　　
+## 引用
+　　
 WE ARE THE SWALLOWS
