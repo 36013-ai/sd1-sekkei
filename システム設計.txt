@@ -1,0 +1,7 @@
+コマンドプロンプトから自分のフォルダに移動する方法
+
+dir
+decktop
+dir
+cd 36013_sakurai junki
+dir
